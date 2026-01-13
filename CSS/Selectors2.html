@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>More Selectors</title>
+    <style>
+
+      /* .box:first-child {
+        background-color: red;
+      } */
+
+      /* .box::first-line {
+        color: yellow;
+      } */
+
+      /* .box:nth-child(even){
+        background-color: blue;
+      } */
+
+      /* .box:nth-last-child(1){
+        background-color: green;
+      } */
+
+      /* for select all elements in a div */
+        /* .boxes *{
+            color: blue;
+            border: 2px solid black;
+        } */
+
+
+        /* attribute selectors */
+        /* [data-color="primary"]{
+          padding-top: 45px;
+        }
+       
+        p, a, .box, [data-color="primary"]{
+          padding-top: 45px;
+        } */
+      
+        /* brfore & after use for insert data dynamically using css */
+      .boxes::before{
+        content: "I am  good";
+        color: red;
+      }
+
+      .boxes::after{
+        content: "Sigma course is also good";
+        color: green;
+      }
+      
+      /*use for given color for selcting text on page */
+      ::selection{
+        color: violet;
+        background-color: black;
+      }
+
+      ::first-letter{
+        color: peru;
+        font-size: 45px;
+      }
+      input::placeholder{
+        color:rgb(80, 80, 82) ;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="boxes">
+      <div data-color="primary" class="box">I am a box</div>
+      <div class="box">I am a box</div>
+      <div class="box">I am a box</div>
+      <input type="text" placeholder="Enter your name here">
+    </div>
+  </body>
+</html>

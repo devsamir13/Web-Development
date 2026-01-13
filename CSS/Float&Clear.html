@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Float & Clear Property</title>
+    <style>
+
+        .cards{
+            border: 2px solid black;
+            display: flow-root;
+
+        }
+
+        img{
+            /* use for float a image or element left or right  */
+            float: left;
+        }
+
+        .card{
+            border: 2px solid red;
+        }
+        .card:nth-child(3){
+            background-color: aqua;
+            /* for clear float property in especific area or not allow to occupie the space */
+            clear: both;
+        }
+
+    </style>
+
+</head>
+<body>
+   <div class="cards">
+     <img src="https://img.freepik.com/free-photo/landscape-with-lake-sunset_395237-259.jpg?semt=ais_hybrid&w=740&q=80"alt="" width="240px" />
+    <div class="card">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Harum nostrum voluptates ipsa, culpa ipsum repellendus at maxime distinctio veniam placeat! Excepturi dignissimos odio hic, ipsam impedit sunt optio distinctio iure similique doloribus quos ut necessitatibus.</div>
+    <div class="card">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maxime cum aut excepturi, aperiam sapiente nemo architecto hic dicta quis, molestiae repellendus? Amet quaerat minima at ratione voluptate beatae nisi veniam magni voluptatibus deserunt in veritatis delectus neque numquam mollitia, eveniet libero eius dignissimos laudantium, hic similique quam pariatur! Sed, libero accusantium veniam natus commodi deserunt ut distinctio cum nostrum accusamus quis reiciendis necessitatibus eligendi non veritatis, voluptatem quo sint inventore dolorum recusandae dolore iste. Quasi ut totam rerum dolor ad aperiam consequuntur exercitationem recusandae, provident, inventore maiores magnam id quos deserunt, ullam sint. Consequuntur dolore, necessitatibus nihil fugiat, eos tempora quo maxime tempore similique, animi dicta harum hic ea molestias iusto ratione sit beatae numquam soluta ducimus nisi veritatis excepturi ut! Aperiam voluptatibus aliquid ut molestias quae voluptatem pariatur tenetur earum exercitationem modi optio, corporis commodi blanditiis fugiat magnam nihil quod temporibus inventore? Nostrum at, cum, eius nisi ad vel facere quibusdam possimus modi velit soluta dicta! Officiis totam itaque ad quidem veritatis dicta explicabo maiores ipsam ullam animi nulla ab temporibus cumque quod obcaecati, repudiandae provident magnam. Deleniti sed dolores laboriosam aliquid odio, incidunt dignissimos optio corporis nisi dolorum eius commodi! Aut iste enim ullam? Blanditiis ad, alias temporibus nesciunt, iste debitis rerum veniam fuga sit exercitationem hic voluptate asperiores natus dolore sed aut quidem! Consequuntur veritatis cumque architecto aspernatur labore nesciunt molestias culpa autem cupiditate itaque possimus officiis beatae maxime accusamus deserunt quisquam quo obcaecati, aut, odio quidem soluta? Unde reiciendis molestiae quidem ex! Nam ducimus autem minus voluptatibus id ratione culpa tenetur aliquam, odio numquam possimus consequuntur, minima esse ipsum nemo et modi accusamus eius? Illum quibusdam assumenda repellat repudiandae adipisci sequi natus doloribus excepturi minus. Odit eveniet dolorum soluta necessitatibus ex repudiandae, qui maiores eum, sunt quaerat sapiente cum impedit. Doloremque impedit sint magni, atque odit voluptate dolores deserunt dolorum excepturi repudiandae, illum nesciunt repellendus laborum quaerat. Cumque aliquam quasi, neque qui magni, consequatur consectetur fugit numquam dolore veritatis reprehenderit maxime repellat. Modi ipsum velit laudantium, harum provident quas? Sequi nulla illo exercitationem nobis obcaecati corporis.</div>
+    <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, ullam itaque eligendi, amet tenetur quisquam hic tempora possimus necessitatibus recusandae asperiores dicta ab ut!</div>
+   </div>
+</body>
+</html>

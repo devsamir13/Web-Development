@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS object fit ,cover and position</title>
+    <style>
+        .container{
+            width: 466px; ;
+            height: 488px;
+            border: 2px solid black;
+            background-color: aqua;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSyD03gARwN3nCD5ByQrJq0Xyr_6_NqfRSyEraqewf_MzOhivy2JB0jd5gk5PnqSfldM0&usqp=CAU");
+            /* if image is small it repeat when use as background imag */
+            background-position: center center;
+            /* use to prevent repeat of image */
+            background-repeat: repeat-x;
+            background-clip: border-box;
+        }
+
+        img{
+            width: 466px;
+            height: 488px;
+            /* use for adjust img */
+            object-fit: contain;
+            /* object-fit: cover; */
+            /* object-fit: fill; */
+
+            /* for adjust img positions */
+            object-position: 50% 50%;
+            /* object-position: top right; */
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- <img src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8=" alt=""> -->
+    </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Excersie Nav Bar with multi color</title>
+    <style>
+
+        :root{
+            --color:rgb(0, 140, 255);
+            --seccolor:rgb(182, 161, 214);
+
+        }
+
+        .container{
+            background-color: rgb(255, 255, 255);
+        }
+        ul{
+            list-style: none;
+            display: flex;
+        }
+        ul li{
+            padding: 23px;
+            margin: 2px;
+            text-decoration: underline;
+            text-decoration-color: rgb(64, 138, 228);
+            text-decoration-thickness: 2px;
+            text-decoration-style: bold;
+            text-indent: 40px;
+        }
+        li:first-child{
+            color: var(--color);
+        }
+
+       li:nth-child(2){
+        color: var(--seccolor);
+       }
+
+       li:nth-child(3){
+        --color: rgb(174, 255, 0);
+        color: var(--color);
+       }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+    </div>
+</body>
+</html>

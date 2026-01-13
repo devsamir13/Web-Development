@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excersie 8</title>
+    <style>
+      .container {
+        width: 99vw;
+        height: 80vh;
+        position: relative;
+        background-color: blue;
+      }
+
+      .box {
+        width: 110px;
+        height: 110px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        background-color: red;
+        border-radius: 100%;
+        animation: bounce 1s cubic-bezier(0.5, 0, 0.5, 1) infinite,
+                   moveX 4s linear infinite;
+      }
+
+      @keyframes bounce {
+        0% {
+          transform: translateY(0) scaleX(1) scaleY(1);
+        }
+        10% {
+          transform: translateY(-10px) scaleX(1.1) scaleY(0.9);
+        }
+        30% {
+          transform: translateY(-200px) scaleX(0.95) scaleY(1.05);
+        }
+        50% {
+          transform: translateY(0) scaleX(1.1) scaleY(0.9);
+        }
+        60% {
+          transform: translateY(-30px) scaleX(1.05) scaleY(0.95);
+        }
+        70% {
+          transform: translateY(0) scaleX(1.1) scaleY(0.9);
+        }
+        100% {
+          transform: translateY(0) scaleX(1) scaleY(1);
+        }
+      }
+
+      @keyframes moveX {
+        0% {
+          left: 0;
+        }
+        100% {
+          left: calc(100% - 110px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box"></div>
+    </div>
+  </body>
+</html>

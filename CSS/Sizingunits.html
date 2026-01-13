@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Sizing Units</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        font-size: 12px;
+      }
+      .box {
+        box-sizing: border-box;
+        border: 2px solid black;
+        /* px depends on resolution */
+        /* width: 233px; */
+        width: 80vw;
+        height: 10vh;
+        margin: auto;
+        background-color: aqua;
+      }
+      .container {
+        box-sizing: border-box;
+        border: 2px solid black;
+        /* vh vw are device specific (reponsive) */
+        width: 80vw;
+        /* height : 80vh */
+        min-height: 80vh;
+        margin: 23px auto;
+        /* font-size: 18px; */
+        background-color: aqua;
+      }
+      .container div {
+        /* font-size: 2em;em is multiplier on current value */
+        font-size: 2rem;
+        border: 2px solid rgb(255, 6, 6);
+        width: 50%;
+      }
+
+      .container > div > div {
+        border: 2px solid rgb(43, 6, 255);
+        width: 50%;
+      }
+
+      .mycont {
+        border: 2px solid black;
+        box-sizing: border-box;
+        margin: 23px auto;
+        color: rgb(3, 3, 0);
+        font-size: 22px;
+        /* width: 100vmin; */
+        width: 80vw;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">This is a box</div>
+    <div class="container">
+      <div>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda
+        laboriosam odio distinctio quaerat ea ipsa sit dolor ad illo asperiores
+        tenetur quis pariatur libero id, officiis facere, deserunt nobisent repudiandae distinctio possimus mollitia
+        assumenda dolores nesciunt inventore, aspernatur ducimus blanditiis!
+        Perspiciatis laudantium, non quisquam omnis aperiam neque doloribus
+        ullam, aliquam asperiores praesentium minus alias veniam nulla quam
+        molestiae error dignissimos incidunt corrupti sed et dolorem nemo qui.
+        Voluptate libero perferenctio error iure neque, officia odio? Beatae
+        doloremque sed sint cumque eum iusto quae harum ducimus delectus
+        voluptatibus a quam totam dolore, cupiditate odio commodi at tempora
+        voluptatum. Accusantium ut aspernatur doloremque assumenda culpa eveniet
+        eligendi atque soluta. Debitis deleniti commodi doloremque iusto nostrum
+        vero reprehenderit!
+        <div>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum
+          perspiciatis unde qui porro enim expedita voluptates excepturi ipsam
+          adipisci consequatur ratione, quos quas aliquam? Odit, dolor
+          accusantium?
+        </div>
+      </div>
+    </div>
+    <div class="mycont">This is another container</div>
+  </body>
+</html>

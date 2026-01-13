@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS shadows</title>
+    <style>
+      .box {
+        /* for giving box shadow */
+        border: 2px solid black;
+        box-shadow: 4px 4px 10px 1px red;
+      }
+      .text {
+        /* for giving text shadow */
+        text-shadow: 4px 4px 5px rgb(65, 26, 221);
+        border: 2px solid black;
+        /* outline is not a border,border is inside the outline and a outline follow the border bihavior*/
+        outline: 4px solid rgb(7, 14, 220);
+        /* this is use to set a space b/w border and outline */
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">I am a box</div>
+    <p class="text">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum, iste
+      possimus. Labore aspernatur sapiente sit, ea doloremque, unde recusandae,
+      tempora at impedit fugit fugiat numquam omnis placeat?
+    </p>
+  </body>
+</html>

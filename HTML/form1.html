@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form 1</title>
+  </head>
+  <body>
+    <form action="post" method="post">
+      <h2>Registration Form for Job</h2>
+      <div>
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="Your Name"
+          placeholder="Enter your Name"
+        />
+      </div>
+      <div>
+        <label for="username">Enter your username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="username"
+        />
+      </div>
+      <div>
+        <label for="email">Enter your Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="xyza@gmail.com"
+        />
+      </div>
+      <div>
+        <p>Gender</p>
+        <input type="radio" id="Male" name="gender" value="Male" />
+        <label for="Male">Male</label>
+        <input type="radio" id="Female" name="gender" value="female" />
+        <label for="Female">Female</label>
+      </div>
+      <div>
+          <label for="fileUpload">Choose a file:</label>
+          <input type="file" name="myfile" id="fileUpload" />
+      </div>
+      <div>
+        <label for="Job">Select Role</label>
+        <select name="Job Role" id="Job">
+          <option value="Software Developer">Developer</option>
+          <option value="Data analysis">Data analysis</option>
+        </select>
+      </div>
+      <span>Enter you comment</span>
+      <div>
+        <textarea name="comment" id="comment" cols="30" rows="10">
+Enter your comment...... </textarea
+        >
+      </div>
+      <div>
+        <button type="submit">submit</button>
+      </div>
+    </form>
+  </body>
+</html>

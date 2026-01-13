@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+    <style>
+        /* element selector */
+        div{
+            background-color: red;
+        }
+
+        /* class selector */
+        .red{
+            color: rgb(8, 106, 6);
+            background-color: aqua;
+        }
+
+        /* id selector */
+        #grey{
+            color: rgb(16, 2, 29);
+            background-color: grey;
+        }
+
+        /* child selector */
+        div > p{
+            color: bisque;
+            background-color: blue;
+        }
+
+        /* descendant selector */
+        div p {
+            color: rgb(9, 229, 75);
+            background-color: brown;
+        }
+
+        /* Universal Selector */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* Pseudo Selector */
+        a:visited{
+            color: brown;
+        }
+        a:link{
+            color: aqua;
+        }
+        a:hover{
+            background-color: red;
+        }
+        p:first-child{
+            color: beige;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        this is main
+    </div>
+    <div class="red">
+        this is a paragraph
+    </div>
+    <div id="grey">
+        this is 2nd paragraph
+    </div>
+    <div>
+         <p>First paragraph</p>
+    </div>
+    <div>
+        <article>
+            <p>this is inner</p>
+        </article>
+    </div>
+    <a href="http://www.google.com">Go to Google</a>
+    <a href="http://www.facebook.com">Go to Facebook</a>
+</body>
+</html>

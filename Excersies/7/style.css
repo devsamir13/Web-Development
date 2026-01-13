@@ -1,0 +1,112 @@
+ * {
+   font-family: "Segoe UI";
+ }
+
+ nav {
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   font-family: "Segoe UI";
+ }
+
+ .right ul {
+   display: flex;
+   gap: 40px;
+ }
+
+ .right ul li {
+   display: flex;
+   list-style: none;
+   color: rgb(56, 56, 56);
+   cursor: pointer;
+ }
+
+ .right ul li span {
+   padding: 0 5px;
+ }
+
+ .right ul li button {
+   display: flex;
+   text-transform: uppercase;
+   border-radius: 3px;
+   background-color: white;
+   padding: 10px 20px;
+   font-weight: 600;
+   cursor: pointer;
+ }
+
+ .mid {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+ }
+
+ .p1 {
+   text-align: center;
+   font-size: 40px;
+   font-weight: 300;
+   font-family: "Segoe UI";
+ }
+
+ .p1 span {
+   font-weight: 600;
+ }
+
+ .p2 {
+   font-size: 18px;
+   text-align: center;
+ }
+
+ #b1 {
+   border: none;
+   border-radius: 6px;
+   color: white;
+   background-color: rgb(134, 194, 243);
+   text-transform: uppercase;
+   padding: 14px 16px;
+   font-size: 12px;
+   font-weight: 700;
+   margin-top: 10px;
+   cursor: pointer;
+ }
+
+ .second {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+ }
+
+ .grid {
+   margin-top: 40px;
+   ;
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   gap: 35px;
+ }
+
+ .btn {
+   border: none;
+   border-radius: 6px;
+   color: white;
+   background-color: rgb(134, 194, 243);
+   padding: 6px 8px;
+   font-weight: 700;
+   cursor: pointer;
+ }
+
+ .green {
+   background-color: rgb(7, 177, 7);
+ }
+
+ .item {
+   padding: 23px;
+   background-color: #f4f6f8;
+   border-radius: 12px;
+ }
+
+ .item-lang {
+   font-weight: 600;
+   text-align: center;
+   padding-bottom: 35px;
+ }

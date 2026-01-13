@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specificity</title>
+    <style>
+        h1{
+            color: aliceblue;
+        }
+        .blue{
+            color: blue;
+        }
+        .yellow{
+            color: yellow;
+        }
+        .green{
+            color: chocolate;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Inline Style - 1000 > ID Selector - 100> Class or Attribute Selector - 10 > Element Selector - 1 > Universal Selector - 0 -->
+    <h1 class="blue yellow green" style="color:red;">CSS Specificity and casecade</h1>
+</body>
+</html>

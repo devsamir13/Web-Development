@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS variables</title>
+    <style>
+      
+      /* this is variables (global) generally created for multiple times use in code any whare by calling them 
+      and its also holds colors ,property and all things which use rpeatatvily in code ()  */
+        :root{
+            --color:red;
+            --seccolor:blue;
+            --defpad:23px;
+            --defop:0.3px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .nav {
+        /* local variable override the global variable */
+        --color:rgb(9, 227, 252);
+        background-color: var(--color);
+      }
+
+      ul{
+        display: flex;
+      }
+       
+      ul li{
+        opacity: var(--defpad);
+        list-style: none;
+        padding:var(--defpad) ;
+        border: 2px solid var(--seccolor);
+      }
+
+      ul li:first-child{
+        /* local variable override the global variable */
+        --color:rgb(243,87,8);
+        background-color: var(--color);
+      }
+
+      .container {
+        background-color: var(--seccolor);
+      }
+
+    </style>
+  </head>
+  <body>
+
+    <div class="nav">
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>contact</li>
+      </ul>
+    </div>
+
+    <div class="container">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sunt corporis
+      earum necessitatibus suscipit molestias velit id illo nisi tenetur ab
+      similique aspernatur, ipsam dolorem magnam? Molestiae eligendi non impedit
+      ipsa, dolorum totam, iusto illo nulla hic quas illum odit corrupti
+      temporibus aperiam, eius accusamus atque.
+    </div>
+
+  </body>
+</html>

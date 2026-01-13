@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Display property</title>
+    <style>
+      *{
+        padding: 0;
+        margin: 0;
+      }
+      .box {
+        border: 2px solid blue;
+        /* convert block element into inline element and width,height etc nothing is work  */
+        /* display: inline; */
+        /* convert block element into inlineBlock element and use for easily appling width,height etc. */
+        display: inline-block;
+        width: 233px;
+        padding: 45px;
+        margin: 34px;
+        /* flex and grid use for content alingment */
+        /* display: flex;
+        justify-content: center; */
+        /* display: grid;
+        justify-content: center; */
+      }
+      .box1{
+        /* this property override/remove the all display property and content also */
+        /* display: none; */
+        /* this is property use when we need the space of content but no need to display */
+        /* visibility: hidden; */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box box1">I am a box</div>
+    <div class="box">I am a another box</div>
+  </body>
+</html>

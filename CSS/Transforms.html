@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 100vw;
+            height: 80vh;
+            margin: 55px;
+            background-color: #ccc;
+            border: 2px solid black;
+        }
+        .box {
+            width: 50px;
+            height: 50px;
+            border: 2px solid purple;
+            background-color: coral;
+            /* transform-origin use to change the point of rotation */
+            /* default value is 50% 50% */
+            transform-origin: 50% 50%;
+            /* transform property use to rotate items and more transforms */
+            transform: rotate(55deg);
+            /* transform: rotateX(40deg);
+            transform: rotateY(40deg); */
+            /* transform: rotateZ(40deg); */
+
+
+
+            /* Scal property use to scal item or increase item size*/
+            /* transform: scale(1.5); */
+            /* transform: scale3d(1.5, 1.5, 1.5); */
+
+            /* skew use to strech item & it not apply on Z asix */
+            /* transform: skew(5deg); */
+
+            /* translate move item from its original position */
+            /* transform: translate(50%);  */
+            /* for multiple transform property */
+            /* transform: translateY(50%) skewX(40deg) translateX(45%);  */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Box</div>
+    </div>
+</body>
+</html>
